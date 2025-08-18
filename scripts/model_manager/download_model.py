@@ -18,7 +18,7 @@ def get_git_root():
     except subprocess.CalledProcessError:
         return None
 
-str git_root = get_git_root()
+git_root: str = get_git_root()
 def load_model_map(path="model_map.json"):
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
